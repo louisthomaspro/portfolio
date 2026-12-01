@@ -6,7 +6,7 @@ import { siteUrl } from "@/i18n/config"
 export const dictionary = {
   profile: {
     name: "Louis Thomas",
-    headline: "Tech Lead / Dev Fullstack · TypeScript, React, AI",
+    headline: "Product Engineer · ex-CTO Minea · Fullstack & IA",
     location: "Toulon, France",
     workMode: "Remote ou hybride",
     website: { label: "louisthomas.pro", url: siteUrl } satisfies Link,
@@ -14,12 +14,12 @@ export const dictionary = {
     linkedin: { label: "linkedin.com/in/louis-thomas", url: "https://www.linkedin.com/in/louis-thomas" } satisfies Link,
     phone: { label: "06 51 49 70 56", url: "tel:+33651497056" } satisfies Link,
     pitch:
-      "Tech Lead / Dev Fullstack, plus de 9 ans d’expérience en TypeScript, ex-CTO Minea. J’aime construire des produits de bout en bout, de l’architecture à l’expérience utilisateur, en conciliant exigences techniques et enjeux business. Code lisible et solutions faciles à maintenir.",
+      "Product Engineer, ex-CTO de Minea. Je fais le lien entre les utilisateurs, le business et la tech.",
     summary:
-      "Tech Lead / Dev Fullstack avec plus de 9 ans d’expérience en TypeScript, dont 2 ans et demi comme CTO de Minea (SaaS à plus de 500 k€ de MRR). J’aime construire des produits de bout en bout, de l’architecture à l’expérience utilisateur, en conciliant exigences techniques et enjeux business. Face aux défis techniques complexes, je privilégie un code lisible et des solutions faciles à maintenir et à faire évoluer.",
-    availability: "Ouvert à un poste de Tech Lead / Dev Fullstack ou de CTO, et aux missions freelance.",
+      "Product Engineer, ex-CTO de Minea. Je fais le lien entre les utilisateurs, le business et la tech. 9 ans d’expérience, dont 2 ans et demi comme CTO d’un produit à plus de 500 k€ de MRR. Je pars des retours utilisateurs et des chiffres pour décider quoi construire, et je travaille au quotidien avec des agents IA.",
+    availability: "Ouvert à un poste de Product Engineer ou de CTO, et aux missions freelance.",
     availabilityDetails:
-      "Ouvert à un poste de Tech Lead / Dev Fullstack ou de CTO, ainsi qu’à des missions freelance. Remote partout en France ou hybride autour de Toulon, déplacements ponctuels à Paris.",
+      "Ouvert à un poste de Product Engineer ou de CTO, ainsi qu’à des missions freelance. Remote partout en France ou hybride autour de Toulon, déplacements ponctuels à Paris.",
   },
   ventures: [
     {
@@ -45,7 +45,7 @@ export const dictionary = {
       summary: "Recherche et analyse de créateurs YouTube pour les marques, pouvant indexer jusqu’à 10 millions de créateurs.",
       description: "Moteur de recherche d’influenceurs YouTube.",
       highlights: [
-        "Pipelines data qui ingèrent, enrichissent et mettent à jour des millions de créateurs et de vidéos YouTube.",
+        "Pipelines data qui relient créateurs, vidéos et marques sponsors, sur des millions de vidéos YouTube, à petit coût.",
         "Lancement auprès des premiers utilisateurs avec abonnements payants.",
       ],
     },
@@ -53,7 +53,7 @@ export const dictionary = {
   experiences: [
     {
       company: "Minea",
-      role: "CTO & Développeur full-stack",
+      role: "CTO",
       start: "2023-04",
       end: "2025-10",
       description:
@@ -65,7 +65,7 @@ export const dictionary = {
       highlights: [
         "Refonte de l’architecture en Next.js pour gagner en flexibilité et accélérer l’itération produit.",
         "Optimisation des performances pour absorber les pics de trafic liés aux campagnes marketing et aux webinaires.",
-        "Automatisation du support avec l’IA.",
+        "Chatbot IA de support mis en place : 80 % des tickets résolus.",
         "Collaboration CDO/CMO sur produit, UX et marketing.",
       ],
     },
@@ -136,7 +136,7 @@ export const dictionary = {
     filterStack: "Filtrer la stack",
     stackLabel: "Stack",
     cvPageTitle: "CV",
-    ogSubtitle: "Ex-CTO de Minea",
+    ogSubtitle: "9 ans d’expérience",
     sections: {
       profile: "Profil",
       experience: "Expérience",
