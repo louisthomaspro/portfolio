@@ -15,7 +15,7 @@ export const dictionary = {
     linkedin: { label: "linkedin.com/in/louis-thomas", url: "https://www.linkedin.com/in/louis-thomas" } satisfies Link,
     phone: { label: "+33 6 51 49 70 56", url: "tel:+33651497056" } satisfies Link,
     pitch:
-      "Product Engineer, former CTO at Minea. I bridge users, business, and tech.",
+      "Product Engineer, former CTO at Minea. I bridge users, business, and tech: understand a need, pick what will have the most impact, build it fast with AI without cutting corners on quality, then look at the numbers to decide what comes next.",
     summary:
       "Product Engineer, former CTO at Minea. I bridge users, business, and tech. 9 years of experience, including two and a half years as CTO of a product at €500k+ MRR. I use user feedback and data to decide what to build, and I work with AI agents every day.",
     availability: "Open to Product Engineer or CTO roles, and freelance engagements.",

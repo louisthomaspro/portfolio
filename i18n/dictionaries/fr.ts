@@ -14,7 +14,7 @@ export const dictionary = {
     linkedin: { label: "linkedin.com/in/louis-thomas", url: "https://www.linkedin.com/in/louis-thomas" } satisfies Link,
     phone: { label: "06 51 49 70 56", url: "tel:+33651497056" } satisfies Link,
     pitch:
-      "Product Engineer, ex-CTO de Minea. Je fais le lien entre les utilisateurs, le business et la tech.",
+      "Product Engineer, ex-CTO de Minea. Je fais le lien entre les utilisateurs, le business et la tech : comprendre un besoin, choisir ce qui a le plus d’impact, le construire vite avec l’IA sans négliger la qualité, puis regarder les chiffres pour décider de la suite.",
     summary:
       "Product Engineer, ex-CTO de Minea. Je fais le lien entre les utilisateurs, le business et la tech. 9 ans d’expérience, dont 2 ans et demi comme CTO d’un produit à plus de 500 k€ de MRR. Je pars des retours utilisateurs et des chiffres pour décider quoi construire, et je travaille au quotidien avec des agents IA.",
     availability: "Ouvert à un poste de Product Engineer ou de CTO, et aux missions freelance.",
