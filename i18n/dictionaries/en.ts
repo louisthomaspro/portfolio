@@ -42,11 +42,11 @@ export const dictionary = {
       start: "2025-12",
       end: "2026-01",
       logo: Blime,
-      summary: "YouTube creator search and analytics for brands, indexing up to 10 million creators.",
+      summary: "YouTube creator search and analytics for brands: 60,000 creators and 2 million videos indexed.",
       description: "YouTube influencer search engine.",
       highlights: [
-        "Data pipelines linking creators, videos, and sponsor brands across millions of YouTube videos, at low cost.",
-        "Launch to early users with paid subscriptions.",
+        "Data pipelines linking creators, videos, and sponsor brands: 60,000 creators and 2 million videos indexed for €35/month.",
+        "First paying customers within 2 months.",
       ],
     },
   ] satisfies Venture[],
@@ -63,10 +63,10 @@ export const dictionary = {
         { value: "4,000", label: "sign-ups / day" },
       ],
       highlights: [
-        "Rebuilt the architecture on Next.js for greater flexibility and faster product iteration.",
+        "Rebuilt the product on Next.js in 5 months with 2 devs: a pricing change now takes 1 day instead of 4–5.",
         "Performance work to handle traffic spikes from marketing campaigns and webinars.",
         "Set up an AI support chatbot: 80% of tickets resolved.",
-        "Partnered with CDO and CMO on product, UX, and marketing.",
+        "Added Google sign-in: 70% of new accounts, +10–15% sign-ups.",
       ],
     },
     {

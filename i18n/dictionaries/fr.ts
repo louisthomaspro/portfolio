@@ -42,11 +42,11 @@ export const dictionary = {
       start: "2025-12",
       end: "2026-01",
       logo: Blime,
-      summary: "Recherche et analyse de créateurs YouTube pour les marques, pouvant indexer jusqu’à 10 millions de créateurs.",
+      summary: "Recherche et analyse de créateurs YouTube pour les marques : 60 000 créateurs et 2 millions de vidéos indexés.",
       description: "Moteur de recherche d’influenceurs YouTube.",
       highlights: [
-        "Pipelines data qui relient créateurs, vidéos et marques sponsors, sur des millions de vidéos YouTube, à petit coût.",
-        "Lancement auprès des premiers utilisateurs avec abonnements payants.",
+        "Pipelines data qui relient créateurs, vidéos et marques sponsors : 60 000 créateurs et 2 millions de vidéos indexés pour 35 € par mois.",
+        "Premiers clients payants en 2 mois.",
       ],
     },
   ] satisfies Venture[],
@@ -63,10 +63,10 @@ export const dictionary = {
         { value: "4 000", label: "inscriptions / jour" },
       ],
       highlights: [
-        "Refonte de l’architecture en Next.js pour gagner en flexibilité et accélérer l’itération produit.",
+        "Refonte en Next.js en 5 mois avec 2 devs : un changement de tarifs prend 1 jour au lieu de 4 à 5.",
         "Optimisation des performances pour absorber les pics de trafic liés aux campagnes marketing et aux webinaires.",
         "Chatbot IA de support mis en place : 80 % des tickets résolus.",
-        "Collaboration CDO/CMO sur produit, UX et marketing.",
+        "Connexion Google ajoutée : 70 % des nouveaux comptes, +10 à 15 % d’inscriptions.",
       ],
     },
     {
