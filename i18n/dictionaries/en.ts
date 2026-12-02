@@ -74,7 +74,6 @@ export const dictionary = {
         "Rebuilt the architecture on Next.js in 5 months for greater flexibility and faster product iteration.",
         "Performance work to handle traffic spikes from marketing campaigns and webinars.",
         "Set up an AI support chatbot: 80% of tickets resolved.",
-        "Added Google sign-in: +10–15% sign-ups.",
         "Partnered with CDO and CMO on product, UX, and marketing.",
       ],
     },

@@ -74,7 +74,6 @@ export const dictionary = {
         "Refonte de l’architecture en Next.js en 5 mois pour gagner en flexibilité et accélérer l’itération produit.",
         "Optimisation des performances pour absorber les pics de trafic liés aux campagnes marketing et aux webinaires.",
         "Chatbot IA de support mis en place : 80 % des tickets résolus.",
-        "Connexion Google ajoutée : +10 à 15 % d’inscriptions.",
         "Collaboration CDO/CMO sur produit, UX et marketing.",
       ],
     },
