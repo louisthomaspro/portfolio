@@ -23,6 +23,15 @@ export const dictionary = {
   },
   ventures: [
     {
+      company: "SeaLife",
+      role: "Projet perso",
+      start: "2026-06",
+      summary:
+        "App iOS et Android d’identification des espèces marines par IA, qui évolue en autonomie : des agents IA (Claude Code) lisent les avis, choisissent les améliorations et les développent.",
+      description:
+        "App iOS et Android d’identification des espèces marines par IA, qui évolue en autonomie : des agents IA (Claude Code) lisent les avis, choisissent les améliorations et les développent.",
+    },
+    {
       company: "Hinter",
       role: "Cofondateur & CTO",
       start: "2026-02",
@@ -32,8 +41,7 @@ export const dictionary = {
         "Analyse publicitaire par IA pour les marques e-commerce et les agences, menée jusqu’au stade prototype.",
       note: "Menée jusqu’au stade prototype.",
       highlights: [
-        "Collecte des publicités concurrentes, avis clients et historiques de tests ; analyse LLM et embeddings pour regrouper les créations et faire émerger les tendances marketing.",
-        "Dashboard et serveur MCP pour consulter les analyses d’une marque.",
+        "Collecte et analyse LLM des publicités concurrentes et avis clients, consultables via un dashboard et un serveur MCP.",
       ],
     },
     {
@@ -45,7 +53,7 @@ export const dictionary = {
       summary: "Recherche et analyse de créateurs YouTube pour les marques : 60 000 créateurs et 2 millions de vidéos indexés.",
       description: "Moteur de recherche d’influenceurs YouTube.",
       highlights: [
-        "Pipelines data qui relient créateurs, vidéos et marques sponsors : 60 000 créateurs et 2 millions de vidéos indexés pour 35 € par mois.",
+        "Pipelines data : 60 000 créateurs, 2 millions de vidéos et leurs marques sponsors, indexés pour 35 € par mois.",
         "Premiers clients payants en 2 mois.",
       ],
     },
@@ -77,8 +85,7 @@ export const dictionary = {
       end: "2022-04",
       description: "Construction d’un CRM interne avec une équipe de 10 personnes.",
       highlights: [
-        "Définition de l’architecture front-end et de la roadmap technique.",
-        "Coordination avec des équipes réparties dans plusieurs pays.",
+        "Architecture front-end, roadmap technique et coordination d’équipes réparties dans plusieurs pays.",
       ],
     },
     {
@@ -88,8 +95,7 @@ export const dictionary = {
       start: "2017-09",
       end: "2020-08",
       highlights: [
-        "Maintenance et évolution d’applications de formation ; outils de reporting et d’analyse pour les équipes métier.",
-        "Backend et coordination agile sur une application mobile e-commerce (Singapour), avec des équipes internationales.",
+        "Applications de formation et outils de reporting, puis backend et agilité sur une app mobile e-commerce à Singapour.",
       ],
     },
   ] satisfies Experience[],

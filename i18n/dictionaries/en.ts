@@ -24,6 +24,15 @@ export const dictionary = {
   },
   ventures: [
     {
+      company: "SeaLife",
+      role: "Side project",
+      start: "2026-06",
+      summary:
+        "iOS and Android app that identifies marine species with AI and evolves on its own: AI agents (Claude Code) read user reviews, pick improvements, and build them.",
+      description:
+        "iOS and Android app that identifies marine species with AI and evolves on its own: AI agents (Claude Code) read user reviews, pick improvements, and build them.",
+    },
+    {
       company: "Hinter",
       role: "Co-founder & CTO",
       start: "2026-02",
@@ -32,8 +41,7 @@ export const dictionary = {
       description: "AI-powered ad intelligence for e-commerce brands and agencies, taken to prototype stage.",
       note: "Taken to prototype stage.",
       highlights: [
-        "Collected competitor ads, customer reviews, and test history; LLM analysis and embeddings to cluster creatives and surface marketing trends.",
-        "Dashboard and MCP server to explore brand analyses.",
+        "LLM analysis of competitor ads and customer reviews, explorable via a dashboard and an MCP server.",
       ],
     },
     {
@@ -45,7 +53,7 @@ export const dictionary = {
       summary: "YouTube creator search and analytics for brands: 60,000 creators and 2 million videos indexed.",
       description: "YouTube influencer search engine.",
       highlights: [
-        "Data pipelines linking creators, videos, and sponsor brands: 60,000 creators and 2 million videos indexed for €35/month.",
+        "Data pipelines: 60,000 creators, 2 million videos, and their sponsor brands, indexed for €35/month.",
         "First paying customers within 2 months.",
       ],
     },
@@ -77,8 +85,7 @@ export const dictionary = {
       end: "2022-04",
       description: "Built an internal CRM with a team of 10 people.",
       highlights: [
-        "Defined front-end architecture and technical roadmap.",
-        "Coordinated teams across multiple countries.",
+        "Front-end architecture, technical roadmap, and coordination of teams across multiple countries.",
       ],
     },
     {
@@ -88,8 +95,7 @@ export const dictionary = {
       start: "2017-09",
       end: "2020-08",
       highlights: [
-        "Maintained and evolved training apps; built reporting and analytics tools for business teams.",
-        "Backend work and agile coordination on a mobile e-commerce app (Singapore), with international teams.",
+        "Training apps and reporting tools, then backend and agile delivery on a mobile e-commerce app in Singapore.",
       ],
     },
   ] satisfies Experience[],
