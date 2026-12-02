@@ -50,10 +50,10 @@ export const dictionary = {
       start: "2025-12",
       end: "2026-01",
       logo: Blime,
-      summary: "YouTube creator search and analytics for brands: 60,000 creators and 2 million videos indexed.",
+      summary: "YouTube creator search and analytics for brands, across millions of videos.",
       description: "YouTube influencer search engine.",
       highlights: [
-        "Data pipelines: 60,000 creators, 2 million videos, and their sponsor brands, indexed for €35/month.",
+        "Data pipelines linking creators, videos, and sponsor brands across millions of YouTube videos, at low cost.",
         "First paying customers within 2 months.",
       ],
     },

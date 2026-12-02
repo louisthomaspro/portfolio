@@ -50,10 +50,10 @@ export const dictionary = {
       start: "2025-12",
       end: "2026-01",
       logo: Blime,
-      summary: "Recherche et analyse de créateurs YouTube pour les marques : 60 000 créateurs et 2 millions de vidéos indexés.",
+      summary: "Recherche et analyse de créateurs YouTube pour les marques, sur des millions de vidéos.",
       description: "Moteur de recherche d’influenceurs YouTube.",
       highlights: [
-        "Pipelines data : 60 000 créateurs, 2 millions de vidéos et leurs marques sponsors, indexés pour 35 € par mois.",
+        "Pipelines data qui relient créateurs, vidéos et marques sponsors, sur des millions de vidéos YouTube, à petit coût.",
         "Premiers clients payants en 2 mois.",
       ],
     },
