@@ -41,7 +41,7 @@ export const dictionary = {
       description: "AI-powered ad intelligence for e-commerce brands and agencies, taken to prototype stage.",
       note: "Taken to prototype stage.",
       highlights: [
-        "LLM analysis of competitor ads and customer reviews, explorable via a dashboard and an MCP server.",
+        "A tool that uses AI to analyze competitor ads and customer reviews, to tell brands what to test next.",
       ],
     },
     {

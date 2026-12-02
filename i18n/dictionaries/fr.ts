@@ -41,7 +41,7 @@ export const dictionary = {
         "Analyse publicitaire par IA pour les marques e-commerce et les agences, menée jusqu’au stade prototype.",
       note: "Menée jusqu’au stade prototype.",
       highlights: [
-        "Collecte et analyse LLM des publicités concurrentes et avis clients, consultables via un dashboard et un serveur MCP.",
+        "Un outil qui analyse par IA les pubs des concurrents et les avis clients, pour dire aux marques quoi tester ensuite.",
       ],
     },
     {
