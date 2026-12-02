@@ -54,7 +54,7 @@ export const dictionary = {
       description: "YouTube influencer search engine.",
       highlights: [
         "Data pipelines linking creators, videos, and sponsor brands across millions of YouTube videos, at low cost.",
-        "First paying customers within 2 months.",
+        "Launch to early users with paid subscriptions.",
       ],
     },
   ] satisfies Venture[],
@@ -71,10 +71,11 @@ export const dictionary = {
         { value: "4,000", label: "sign-ups / day" },
       ],
       highlights: [
-        "Rebuilt the product on Next.js in 5 months with 2 devs: a pricing change now takes 1 day instead of 4–5.",
+        "Rebuilt the architecture on Next.js in 5 months for greater flexibility and faster product iteration.",
         "Performance work to handle traffic spikes from marketing campaigns and webinars.",
         "Set up an AI support chatbot: 80% of tickets resolved.",
-        "Added Google sign-in: 70% of new accounts, +10–15% sign-ups.",
+        "Added Google sign-in: +10–15% sign-ups.",
+        "Partnered with CDO and CMO on product, UX, and marketing.",
       ],
     },
     {
