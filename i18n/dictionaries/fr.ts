@@ -23,6 +23,15 @@ export const dictionary = {
   },
   ventures: [
     {
+      company: "SeaLife",
+      role: "Projet perso",
+      start: "2026-06",
+      summary:
+        "App iOS et Android d’identification des espèces marines par IA, qui évolue en autonomie : des agents IA (Claude Code) lisent les avis, choisissent les améliorations et les développent.",
+      description:
+        "App iOS et Android d’identification des espèces marines par IA, qui évolue en autonomie : des agents IA (Claude Code) lisent les avis, choisissent les améliorations et les développent.",
+    },
+    {
       company: "Hinter",
       role: "Cofondateur & CTO",
       start: "2026-02",
@@ -32,8 +41,7 @@ export const dictionary = {
         "Analyse publicitaire par IA pour les marques e-commerce et les agences, menée jusqu’au stade prototype.",
       note: "Menée jusqu’au stade prototype.",
       highlights: [
-        "Collecte des publicités concurrentes, avis clients et historiques de tests ; analyse LLM et embeddings pour regrouper les créations et faire émerger les tendances marketing.",
-        "Dashboard et serveur MCP pour consulter les analyses d’une marque.",
+        "Un outil qui analyse par IA les pubs des concurrents et les avis clients, pour dire aux marques quoi tester ensuite.",
       ],
     },
     {
@@ -42,7 +50,7 @@ export const dictionary = {
       start: "2025-12",
       end: "2026-01",
       logo: Blime,
-      summary: "Recherche et analyse de créateurs YouTube pour les marques, pouvant indexer jusqu’à 10 millions de créateurs.",
+      summary: "Recherche et analyse de créateurs YouTube pour les marques, sur des millions de vidéos.",
       description: "Moteur de recherche d’influenceurs YouTube.",
       highlights: [
         "Pipelines data qui relient créateurs, vidéos et marques sponsors, sur des millions de vidéos YouTube, à petit coût.",
@@ -63,7 +71,7 @@ export const dictionary = {
         { value: "4 000", label: "inscriptions / jour" },
       ],
       highlights: [
-        "Refonte de l’architecture en Next.js pour gagner en flexibilité et accélérer l’itération produit.",
+        "Refonte de l’architecture en Next.js en 5 mois pour gagner en flexibilité et accélérer l’itération produit.",
         "Optimisation des performances pour absorber les pics de trafic liés aux campagnes marketing et aux webinaires.",
         "Chatbot IA de support mis en place : 80 % des tickets résolus.",
         "Collaboration CDO/CMO sur produit, UX et marketing.",
@@ -77,8 +85,7 @@ export const dictionary = {
       end: "2022-04",
       description: "Construction d’un CRM interne avec une équipe de 10 personnes.",
       highlights: [
-        "Définition de l’architecture front-end et de la roadmap technique.",
-        "Coordination avec des équipes réparties dans plusieurs pays.",
+        "Architecture front-end, roadmap technique et coordination d’équipes réparties dans plusieurs pays.",
       ],
     },
     {
@@ -88,8 +95,7 @@ export const dictionary = {
       start: "2017-09",
       end: "2020-08",
       highlights: [
-        "Maintenance et évolution d’applications de formation ; outils de reporting et d’analyse pour les équipes métier.",
-        "Backend et coordination agile sur une application mobile e-commerce (Singapour), avec des équipes internationales.",
+        "Applications de formation et outils de reporting, puis backend et agilité sur une app mobile e-commerce à Singapour.",
       ],
     },
   ] satisfies Experience[],
