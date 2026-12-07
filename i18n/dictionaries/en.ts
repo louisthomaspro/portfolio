@@ -39,7 +39,6 @@ export const dictionary = {
       end: "2026-06",
       summary: "AI-powered ad intelligence for e-commerce brands and agencies, taken to prototype stage.",
       description: "AI-powered ad intelligence for e-commerce brands and agencies, taken to prototype stage.",
-      note: "Taken to prototype stage.",
       highlights: [
         "A tool that uses AI to analyze competitor ads and customer reviews, to tell brands what to test next.",
       ],
