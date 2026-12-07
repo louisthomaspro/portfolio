@@ -30,6 +30,7 @@ export const dictionary = {
         "App iOS et Android d’identification des espèces marines par IA, qui évolue en autonomie : des agents IA (Claude Code) lisent les avis, choisissent les améliorations et les développent.",
       description:
         "App iOS et Android d’identification des espèces marines par IA, qui évolue en autonomie : des agents IA (Claude Code) lisent les avis, choisissent les améliorations et les développent.",
+      note: "App d’identification marine qui évolue en autonomie : des agents IA (Claude Code) lisent les avis et développent les améliorations.",
     },
     {
       company: "Hinter",
@@ -39,7 +40,7 @@ export const dictionary = {
       summary: "Analyse publicitaire par IA pour les marques e-commerce et les agences, menée jusqu’au stade prototype.",
       description:
         "Analyse publicitaire par IA pour les marques e-commerce et les agences, menée jusqu’au stade prototype.",
-      note: "Menée jusqu’au stade prototype.",
+      note: "Un outil qui analyse par IA les pubs des concurrents et les avis clients, pour dire aux marques quoi tester ensuite.",
       highlights: [
         "Un outil qui analyse par IA les pubs des concurrents et les avis clients, pour dire aux marques quoi tester ensuite.",
       ],

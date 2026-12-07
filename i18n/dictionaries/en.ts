@@ -31,6 +31,7 @@ export const dictionary = {
         "iOS and Android app that identifies marine species with AI and evolves on its own: AI agents (Claude Code) read user reviews, pick improvements, and build them.",
       description:
         "iOS and Android app that identifies marine species with AI and evolves on its own: AI agents (Claude Code) read user reviews, pick improvements, and build them.",
+      note: "Marine species ID app that evolves on its own: AI agents (Claude Code) read user reviews and build the improvements.",
     },
     {
       company: "Hinter",
@@ -39,7 +40,7 @@ export const dictionary = {
       end: "2026-06",
       summary: "AI-powered ad intelligence for e-commerce brands and agencies, taken to prototype stage.",
       description: "AI-powered ad intelligence for e-commerce brands and agencies, taken to prototype stage.",
-      note: "Taken to prototype stage.",
+      note: "A tool that uses AI to analyze competitor ads and customer reviews, to tell brands what to test next.",
       highlights: [
         "A tool that uses AI to analyze competitor ads and customer reviews, to tell brands what to test next.",
       ],
